@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estética DALIZ | Uñas, Pestañas, Ceja HD, Alaciados y Cortes</title>
+    <meta name="description" content="Estética DALIZ en Col. Progreso (Calle Bernal Díaz del Castillo entre Coahuila y Chihuahua). Uñas acrílicas, gel semipermanente, pedicura y manicura, extensiones de pestañas, ceja HD, alaciados y cortes de dama y caballero.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Cormorant Garamond', 'serif'],
+                    },
+                    colors: {
+                        lila: {
+                            50: '#FAF7FF',
+                            100: '#F3EBFF',
+                            200: '#E7D8FD',
+                            300: '#D4B8FA',
+                            400: '#BC90F5',
+                            500: '#A36AE8',
+                            600: '#8A4BD4',
+                            700: '#7238B3',
+                            800: '#5D2F90',
+                            900: '#3D1E63',
+                        },
+                        pastel: {
+                            rose: '#FDF0F6',
+                            pink: '#F9D8E9',
+                            peach: '#FFF2EB',
+                            mint: '#EEFBF6',
+                            cream: '#FFFDFB',
+                            plum: '#3B2848',
+                            muted: '#6D587D',
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 35px -10px rgba(138, 75, 212, 0.14)',
+                        'card': '0 8px 28px -6px rgba(93, 47, 144, 0.10)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-nav {
+            background: rgba(255, 253, 251, 0.90);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .hero-pastel-bg {
+            background:
+                radial-gradient(circle at 12% 18%, rgba(212, 184, 250, 0.42) 0%, transparent 45%),
+                radial-gradient(circle at 88% 22%, rgba(249, 216, 233, 0.55) 0%, transparent 42%),
+                radial-gradient(circle at 75% 85%, rgba(255, 242, 235, 0.70) 0%, transparent 45%),
+                linear-gradient(180deg, #FAF7FF 0%, #FFFDFB 100%);
+        }
+        .lila-gradient-btn {
+            background: linear-gradient(135deg, #A36AE8 0%, #8A4BD4 55%, #C07CEB 100%);
+        }
+        .lila-gradient-btn:hover {
+            background: linear-gradient(135deg, #8A4BD4 0%, #7238B3 100%);
+        }
+        .text-gradient-lila {
+            background: linear-gradient(135deg, #7238B3 0%, #A36AE8 55%, #D977A8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .blob-shape {
+            border-radius: 60% 40% 55% 45% / 48% 58% 42% 52%;
+        }
+        .gallery-card img {
+            transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .gallery-card:hover img {
+            transform: scale(1.06);
+        }
+    </style>
+</head>
+<body class="font-sans text-pastel-plum bg-pastel-cream antialiased selection:bg-lila-300 selection:text-lila-900">
+
+    <!-- Barra superior informativa -->
+    <div class="bg-lila-100/90 text-lila-900 text-xs py-2.5 border-b border-lila-200/80 hidden md:block">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center gap-4">
+            <div class="flex items-center gap-2 truncate">
+                <i class="fa-solid fa-location-dot text-lila-600"></i>
+                <span>
+                    <strong>Col. Progreso</strong> — Calle Bernal Díaz del Castillo, entre calles Coahuila y Chihuahua
+                </span>
+            </div>
+            <div class="flex items-center gap-4 shrink-0 font-medium">
+                <span class="text-pastel-muted flex items-center gap-1.5">
+                    <i class="fa-regular fa-clock text-lila-600"></i>
+                    Lun–Vie 10–6 (Mar y Sáb hasta las 4)
+                </span>
+                <span class="text-lila-300">|</span>
+                <a href="tel:7445053233" class="hover:text-lila-600 transition flex items-center gap-1">
+                    <i class="fa-solid fa-phone text-lila-500"></i> 744 505 3233
+                </a>
+                <a href="tel:7443551147" class="hover:text-lila-600 transition flex items-center gap-1">
+                    <i class="fa-solid fa-phone text-lila-500"></i> 744 355 1147
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navegación principal -->
+    <header class="sticky top-0 z-40 glass-nav border-b border-lila-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Logo / Marca -->
+            <a href="#inicio" class="flex items-center gap-3 group">
+                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-lila-300 via-lila-400 to-pink-300 flex items-center justify-center text-white shadow-soft group-hover:scale-105 transition">
+                    <i class="fa-solid fa-spa text-lg"></i>
+                </div>
+                <div>
+                    <span class="font-serif text-2xl sm:text-3xl font-bold tracking-wide text-lila-900 leading-none block">
+                        DALIZ
+                    </span>
+                    <span class="text-[11px] uppercase tracking-[0.24em] text-lila-600 font-semibold block mt-0.5">
+                        Estética &amp; Belleza
+                    </span>
+                </div>
+            </a>
+
+            <!-- Links escritorio -->
+            <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-pastel-muted">
+                <a href="#inicio" class="hover:text-lila-700 transition">Inicio</a>
+                <a href="#servicios" class="hover:text-lila-700 transition">Servicios</a>
+                <a href="#galeria" class="hover:text-lila-700 transition">Trabajos</a>
+                <a href="#salon" class="hover:text-lila-700 transition">Nuestro Salón</a>
+                <a href="#horarios" class="hover:text-lila-700 transition">Horarios y Ubicación</a>
+            </nav>
+
+            <!-- Botón cita + menú móvil -->
+            <div class="flex items-center gap-3">
+                <a href="#agendar" class="hidden sm:inline-flex items-center gap-2 lila-gradient-btn text-white text-sm font-semibold px-5 py-2.5 rounded-full shadow-soft transition transform hover:-translate-y-0.5">
+                    <i class="fa-regular fa-calendar-check"></i>
+                    Agendar Cita
+                </a>
+                <button id="mobile-menu-btn" aria-label="Abrir menú" class="lg:hidden w-10 h-10 rounded-xl bg-lila-100 text-lila-700 flex items-center justify-center hover:bg-lila-200 transition">
+                    <i class="fa-solid fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menú móvil desplegable -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-pastel-cream border-t border-lila-200/70 px-4 py-4 space-y-2 shadow-lg">
+            <a href="#inicio" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-lila-100 text-pastel-plum font-medium">Inicio</a>
+            <a href="#servicios" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-lila-100 text-pastel-plum font-medium">Servicios</a>
+            <a href="#galeria" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-lila-100 text-pastel-plum font-medium">Trabajos Realizados</a>
+            <a href="#salon" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-lila-100 text-pastel-plum font-medium">Nuestro Salón</a>
+            <a href="#horarios" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-lila-100 text-pastel-plum font-medium">Horarios y Ubicación</a>
+            <a href="#agendar" class="mobile-link block text-center lila-gradient-btn text-white font-semibold px-4 py-3 rounded-xl mt-2">
+                <i class="fa-brands fa-whatsapp mr-1.5"></i> Agendar Cita
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-pastel-bg relative overflow-hidden pt-10 pb-16 lg:pt-16 lg:pb-24">
+        <!-- Decoración pastel sutil -->
+        <div class="absolute -top-24 -left-24 w-72 h-72 bg-lila-200/40 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-pastel-pink/50 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Texto principal -->
+                <div class="lg:col-span-6 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-lila-100 border border-lila-200 text-lila-700 text-xs sm:text-sm font-semibold">
+                        <span class="w-2 h-2 rounded-full bg-lila-500 animate-pulse"></span>
+                        Tu espacio de belleza en Col. Progreso
+                    </div>
+
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] text-lila-900">
+                        Realza tu belleza natural en <span class="text-gradient-lila italic">Estética DALIZ</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-pastel-muted leading-relaxed max-w-xl mx-auto lg:mx-0">
+                        Cuidamos cada detalle de tu imagen con dedicación y estilo: uñas acrílicas, gel semipermanente, pedicura y manicura, extensiones de pestañas, ceja HD, alaciados y cortes para dama y caballero.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
+                        <a href="#agendar" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 lila-gradient-btn text-white font-semibold px-7 py-3.5 rounded-full shadow-soft transition transform hover:-translate-y-0.5">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            Reservar por WhatsApp
+                        </a>
+                        <a href="#servicios" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/90 hover:bg-lila-50 text-lila-800 border border-lila-200 font-semibold px-7 py-3.5 rounded-full transition">
+                            Ver Servicios
+                            <i class="fa-solid fa-arrow-down text-xs"></i>
+                        </a>
+                    </div>
+
+                    <!-- Badges rápidos -->
+                    <div class="grid grid-cols-3 gap-3 pt-4 max-w-lg mx-auto lg:mx-0">
+                        <div class="bg-white/80 backdrop-blur-sm border border-lila-100 rounded-2xl p-3 text-center shadow-sm">
+                            <i class="fa-solid fa-hand-sparkles text-lila-500 text-lg mb-1"></i>
+                            <p class="text-xs font-semibold text-lila-900">Uñas &amp; Gel</p>
+                        </div>
+                        <div class="bg-white/80 backdrop-blur-sm border border-lila-100 rounded-2xl p-3 text-center shadow-sm">
+                            <i class="fa-solid fa-eye text-lila-500 text-lg mb-1"></i>
+                            <p class="text-xs font-semibold text-lila-900">Pestañas &amp; Ceja HD</p>
+                        </div>
+                        <div class="bg-white/80 backdrop-blur-sm border border-lila-100 rounded-2xl p-3 text-center shadow-sm">
+                            <i class="fa-solid fa-scissors text-lila-500 text-lg mb-1"></i>
+                            <p class="text-xs font-semibold text-lila-900">Alaciado &amp; Cortes</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Collage visual con fotos reales -->
+                <div class="lg:col-span-6">
+                    <div class="relative max-w-lg mx-auto">
+                        <div class="grid grid-cols-2 gap-4 items-center">
+                            <div class="space-y-4">
+                                <div class="rounded-3xl overflow-hidden shadow-card border-4 border-white aspect-[4/5] bg-lila-100">
+                                    <img src="./Imagenes/Daliz_Ejemplo%20Alasiado.jpeg" alt="Alaciado perfecto en Estética DALIZ" class="w-full h-full object-cover">
+                                </div>
+                                <div class="bg-white/95 backdrop-blur-sm rounded-2xl p-4 shadow-card border border-lila-100 flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-lila-100 text-lila-600 flex items-center justify-center shrink-0">
+                                        <i class="fa-solid fa-phone-volume"></i>
+                                    </div>
+                                    <div class="text-xs">
+                                        <p class="text-pastel-muted">Llámanos o mándanos Whats</p>
+                                        <p class="font-bold text-lila-900 text-sm">744 505 3233</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="space-y-4 pt-6">
+                                <div class="rounded-3xl overflow-hidden shadow-card border-4 border-white aspect-square bg-pastel-rose">
+                                    <img src="./Imagenes/Daliz_Ejemplo%20U%C3%B1as2.jpeg" alt="Uñas acrílicas elegantes en Estética DALIZ" class="w-full h-full object-cover">
+                                </div>
+                                <div class="rounded-3xl overflow-hidden shadow-card border-4 border-white aspect-[4/3] bg-lila-100">
+                                    <img src="./Imagenes/Local_daliz.jpeg" alt="Interior del salón Estética DALIZ" class="w-full h-full object-cover">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Servicios -->
+    <section id="servicios" class="py-16 lg:py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+                <span class="inline-block text-xs uppercase tracking-[0.22em] font-bold text-lila-600 bg-lila-100 px-4 py-1.5 rounded-full">
+                    Nuestros Servicios
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-lila-900">
+                    Todo para consentirte en un solo lugar
+                </h2>
+                <p class="text-pastel-muted text-sm sm:text-base">
+                    Trabajamos con higiene, dedicación y productos de calidad para lograr resultados duraderos que se adapten a tu estilo.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Servicio 1 -->
+                <div class="group bg-lila-50/70 hover:bg-white border border-lila-100 hover:border-lila-300 rounded-3xl p-6 transition duration-300 hover:shadow-card flex flex-col justify-between">
+                    <div>
+                        <div class="w-13 h-13 w-12 h-12 rounded-2xl bg-lila-200/70 text-lila-700 flex items-center justify-center mb-5 group-hover:scale-110 transition">
+                            <i class="fa-solid fa-gem text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-lila-900 mb-2">Uñas Acrílicas</h3>
+                        <p class="text-sm text-pastel-muted leading-relaxed">
+                            Aplicación escultural o con tip, diseños personalizados, pedrería, relieve y acabados elegantes o creativos.
+                        </p>
+                    </div>
+                    <a href="#agendar" data-service="Aplicación de uñas acrílicas" class="service-select-btn mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-lila-700 hover:text-lila-500 transition">
+                        Agendar este servicio <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Servicio 2 -->
+                <div class="group bg-pastel-rose/70 hover:bg-white border border-pink-100 hover:border-lila-300 rounded-3xl p-6 transition duration-300 hover:shadow-card flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-pink-200/70 text-pink-700 flex items-center justify-center mb-5 group-hover:scale-110 transition">
+                            <i class="fa-solid fa-wand-magic-sparkles text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-lila-900 mb-2">Gel Semipermanente</h3>
+                        <p class="text-sm text-pastel-muted leading-relaxed">
+                            Color vibrante, brillo espejo y duración prolongada sobre uña natural, desde tonos pastel hasta arte a mano alzada.
+                        </p>
+                    </div>
+                    <a href="#agendar" data-service="Aplicación de gel semipermanente" class="service-select-btn mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-lila-700 hover:text-lila-500 transition">
+                        Agendar este servicio <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Servicio 3 -->
+                <div class="group bg-pastel-mint/70 hover:bg-white border border-emerald-100 hover:border-lila-300 rounded-3xl p-6 transition duration-300 hover:shadow-card flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-5 group-hover:scale-110 transition">
+                            <i class="fa-solid fa-spa text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-lila-900 mb-2">Pedicura y Manicura</h3>
+                        <p class="text-sm text-pastel-muted leading-relaxed">
+                            Limpieza profunda, cuidado de cutícula, exfoliación e hidratación para manos y pies suaves, sanos y arreglados.
+                        </p>
+                    </div>
+                    <a href="#agendar" data-service="Pedicura y manicura" class="service-select-btn mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-lila-700 hover:text-lila-500 transition">
+                        Agendar este servicio <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Servicio 4 -->
+                <div class="group bg-pastel-peach/75 hover:bg-white border border-orange-100 hover:border-lila-300 rounded-3xl p-6 transition duration-300 hover:shadow-card flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-orange-100 text-amber-700 flex items-center justify-center mb-5 group-hover:scale-110 transition">
+                            <i class="fa-solid fa-eye text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-lila-900 mb-2">Extensiones de Pestañas</h3>
+                        <p class="text-sm text-pastel-muted leading-relaxed">
+                            Mirada definida y natural o con mayor volumen, colocación cuidadosa pelo a pelo para lucir espectacular día y noche.
+                        </p>
+                    </div>
+                    <a href="#agendar" data-service="Aplicación de extensiones de pestañas" class="service-select-btn mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-lila-700 hover:text-lila-500 transition">
+                        Agendar este servicio <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Servicio 5 -->
+                <div class="group bg-pastel-rose/70 hover:bg-white border border-pink-100 hover:border-lila-300 rounded-3xl p-6 transition duration-300 hover:shadow-card flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-pink-200/70 text-pink-700 flex items-center justify-center mb-5 group-hover:scale-110 transition">
+                            <i class="fa-solid fa-feather-pointed text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-lila-900 mb-2">Ceja HD</h3>
+                        <p class="text-sm text-pastel-muted leading-relaxed">
+                            Diseño acorde a la armonía de tu rostro, perfilado preciso y sombreado definido para enmarcar tu mirada.
+                        </p>
+                    </div>
+                    <a href="#agendar" data-service="Ceja HD" class="service-select-btn mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-lila-700 hover:text-lila-500 transition">
+                        Agendar este servicio <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Servicio 6 -->
+                <div class="group bg-lila-50/70 hover:bg-white border border-lila-100 hover:border-lila-300 rounded-3xl p-6 transition duration-300 hover:shadow-card flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-lila-200/70 text-lila-700 flex items-center justify-center mb-5 group-hover:scale-110 transition">
+                            <i class="fa-solid fa-sparkles text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-lila-900 mb-2">Alaciados Permanentes y Exprés</h3>
+                        <p class="text-sm text-pastel-muted leading-relaxed">
+                            Cabello liso, sedoso, sin frizz y con brillo natural. Elige entre alaciado permanente o exprés según tu necesidad.
+                        </p>
+                    </div>
+                    <a href="#agendar" data-service="Alaciados permanentes y exprés" class="service-select-btn mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-lila-700 hover:text-lila-500 transition">
+                        Agendar este servicio <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Servicio 7 -->
+                <div class="group bg-pastel-peach/75 hover:bg-white border border-orange-100 hover:border-lila-300 rounded-3xl p-6 transition duration-300 hover:shadow-card flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-orange-100 text-amber-700 flex items-center justify-center mb-5 group-hover:scale-110 transition">
+                            <i class="fa-solid fa-scissors text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-lila-900 mb-2">Cortes de Dama</h3>
+                        <p class="text-sm text-pastel-muted leading-relaxed">
+                            Cortes modernos, en capas, bob, despunte o cambio de look completo respetando la textura y caída de tu cabello.
+                        </p>
+                    </div>
+                    <a href="#agendar" data-service="Corte de dama" class="service-select-btn mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-lila-700 hover:text-lila-500 transition">
+                        Agendar este servicio <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Servicio 8 -->
+                <div class="group bg-pastel-mint/70 hover:bg-white border border-emerald-100 hover:border-lila-300 rounded-3xl p-6 transition duration-300 hover:shadow-card flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-5 group-hover:scale-110 transition">
+                            <i class="fa-solid fa-user-tie text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-lila-900 mb-2">Cortes de Caballero</h3>
+                        <p class="text-sm text-pastel-muted leading-relaxed">
+                            Cortes clásicos y actuales, desvanecidos y arreglos limpios con excelente presentación para toda ocasión.
+                        </p>
+                    </div>
+                    <a href="#agendar" data-service="Corte de caballero" class="service-select-btn mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-lila-700 hover:text-lila-500 transition">
+                        Agendar este servicio <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería de Trabajos Reales -->
+    <section id="galeria" class="py-16 lg:py-24 bg-lila-50/70 border-y border-lila-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                <div class="space-y-2.5 max-w-xl">
+                    <span class="inline-block text-xs uppercase tracking-[0.22em] font-bold text-lila-600 bg-white border border-lila-200 px-4 py-1.5 rounded-full">
+                        Galería Real
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-lila-900">
+                        Algunos de nuestros trabajos
+                    </h2>
+                    <p class="text-pastel-muted text-sm sm:text-base">
+                        Resultados reales realizados en nuestro salón. Haz clic en cualquier fotografía para verla en detalle.
+                    </p>
+                </div>
+
+                <!-- Filtros -->
+                <div class="flex flex-wrap gap-2" id="gallery-filters">
+                    <button data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs font-semibold bg-lila-600 text-white shadow-sm transition">
+                        Todos
+                    </button>
+                    <button data-filter="unas" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-pastel-muted border border-lila-200 hover:bg-lila-100 transition">
+                        Uñas
+                    </button>
+                    <button data-filter="pestanas" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-pastel-muted border border-lila-200 hover:bg-lila-100 transition">
+                        Pestañas y Ceja
+                    </button>
+                    <button data-filter="cabello" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-pastel-muted border border-lila-200 hover:bg-lila-100 transition">
+                        Alaciado
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6" id="gallery-grid">
+                <!-- Trabajo 1: Uñas diseño colorido -->
+                <div class="gallery-card group cursor-pointer bg-white rounded-3xl overflow-hidden shadow-card border border-lila-100" data-category="unas" data-title="Gel Semipermanente &amp; Diseño Artístico" data-desc="Diseño divertido y colorido a mano alzada en tonos pastel y brillantes." data-src="./Imagenes/Daliz_Ejemplo%20U%C3%B1as1.jpeg">
+                    <div class="aspect-[4/5] overflow-hidden bg-lila-100 relative">
+                        <img src="./Imagenes/Daliz_Ejemplo%20U%C3%B1as1.jpeg" alt="Diseño artístico de uñas en gel semipermanente" class="w-full h-full object-cover object-center">
+                        <span class="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-lila-800 text-[11px] font-bold px-3 py-1 rounded-full">
+                            Uñas &amp; Gel
+                        </span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-serif text-xl font-bold text-lila-900">Diseño Artístico</h3>
+                        <p class="text-xs text-pastel-muted mt-1">Gel semipermanente con detalles a mano alzada.</p>
+                    </div>
+                </div>
+
+                <!-- Trabajo 2: Uñas acrílicas con mariposa/perlas -->
+                <div class="gallery-card group cursor-pointer bg-white rounded-3xl overflow-hidden shadow-card border border-lila-100" data-category="unas" data-title="Uñas Acrílicas con Pedrería" data-desc="Aplicación acrílica elegante con efecto glitter, perlas y aplicación 3D." data-src="./Imagenes/Daliz_Ejemplo%20U%C3%B1as2.jpeg">
+                    <div class="aspect-[4/5] overflow-hidden bg-lila-100 relative">
+                        <img src="./Imagenes/Daliz_Ejemplo%20U%C3%B1as2.jpeg" alt="Uñas acrílicas con glitter y perlas" class="w-full h-full object-cover object-center">
+                        <span class="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-lila-800 text-[11px] font-bold px-3 py-1 rounded-full">
+                            Uñas Acrílicas
+                        </span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-serif text-xl font-bold text-lila-900">Acrílico &amp; Relieve</h3>
+                        <p class="text-xs text-pastel-muted mt-1">Acabado cristal, glitter plateado y perlas.</p>
+                    </div>
+                </div>
+
+                <!-- Trabajo 3: Pestañas y Ceja -->
+                <div class="gallery-card group cursor-pointer bg-white rounded-3xl overflow-hidden shadow-card border border-lila-100" data-category="pestanas" data-title="Extensiones de Pestañas y Ceja HD" data-desc="Mirada expresiva y natural con diseño de ceja HD y extensiones de pestañas." data-src="./Imagenes/Daliz_Ejemplo%20Pesta%C3%B1as.jpeg">
+                    <div class="aspect-[4/5] overflow-hidden bg-lila-100 relative">
+                        <img src="./Imagenes/Daliz_Ejemplo%20Pesta%C3%B1as.jpeg" alt="Extensiones de pestañas y ceja HD" class="w-full h-full object-cover object-center">
+                        <span class="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-lila-800 text-[11px] font-bold px-3 py-1 rounded-full">
+                            Pestañas &amp; Ceja
+                        </span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-serif text-xl font-bold text-lila-900">Pestañas &amp; Ceja HD</h3>
+                        <p class="text-xs text-pastel-muted mt-1">Definición natural y volumen equilibrado.</p>
+                    </div>
+                </div>
+
+                <!-- Trabajo 4: Alaciado -->
+                <div class="gallery-card group cursor-pointer bg-white rounded-3xl overflow-hidden shadow-card border border-lila-100" data-category="cabello" data-title="Alaciado Permanente y Exprés" data-desc="Cabello visiblemente más liso, suave, manejable y con brillo espectacular." data-src="./Imagenes/Daliz_Ejemplo%20Alasiado.jpeg">
+                    <div class="aspect-[4/5] overflow-hidden bg-lila-100 relative">
+                        <img src="./Imagenes/Daliz_Ejemplo%20Alasiado.jpeg" alt="Alaciado permanente con brillo natural" class="w-full h-full object-cover object-center">
+                        <span class="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-lila-800 text-[11px] font-bold px-3 py-1 rounded-full">
+                            Alaciado
+                        </span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-serif text-xl font-bold text-lila-900">Alaciado Sedoso</h3>
+                        <p class="text-xs text-pastel-muted mt-1">Control de frizz y brillo saludable.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Nuestro Salón -->
+    <section id="salon" class="py-16 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+                <div class="lg:col-span-6">
+                    <div class="relative rounded-[2rem] overflow-hidden shadow-soft border-4 border-lila-100">
+                        <img src="./Imagenes/Local_daliz.jpeg" alt="Instalaciones de Estética DALIZ en Col. Progreso" class="w-full h-auto object-cover cursor-pointer gallery-trigger" data-title="Estética DALIZ — Nuestro Salón" data-desc="Espacio cómodo y equipado para uñas, pestañas, ceja HD y estilismo en Col. Progreso." data-src="./Imagenes/Local_daliz.jpeg">
+                        <div class="absolute bottom-4 left-4 right-4 bg-white/92 backdrop-blur-md rounded-2xl p-4 border border-lila-100 shadow-sm flex items-center justify-between gap-4">
+                            <div>
+                                <p class="text-xs font-bold uppercase tracking-wider text-lila-600">Ambiente Acogedor</p>
+                                <p class="text-sm font-semibold text-lila-900">Áreas dedicadas para uñas, pestañas y cabello</p>
+                            </div>
+                            <span class="w-10 h-10 rounded-full bg-lila-100 text-lila-700 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-heart"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="inline-block text-xs uppercase tracking-[0.22em] font-bold text-lila-600 bg-lila-100 px-4 py-1.5 rounded-full">
+                        Conócenos
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-lila-900 leading-tight">
+                        Un espacio pensado para que te relajes y salgas radiante
+                    </h2>
+                    <p class="text-pastel-muted leading-relaxed">
+                        En <strong>Estética DALIZ</strong> te recibimos en un ambiente limpio, cómodo y cálido, con estaciones especializadas para cada servicio: mesa de manicura y uñas, camilla confortable para extensiones de pestañas y ceja HD, y área de estilismo para alaciados y cortes.
+                    </p>
+
+                    <div class="grid sm:grid-cols-2 gap-4 pt-2">
+                        <div class="flex items-start gap-3 p-4 rounded-2xl bg-lila-50 border border-lila-100">
+                            <div class="w-9 h-9 rounded-xl bg-lila-200/70 text-lila-700 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm text-lila-900">Atención Personalizada</h4>
+                                <p class="text-xs text-pastel-muted mt-0.5">Te asesoramos según tu estilo y tipo de cabello o piel.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 p-4 rounded-2xl bg-pastel-rose border border-pink-100">
+                            <div class="w-9 h-9 rounded-xl bg-pink-200/70 text-pink-700 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-shield-heart"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm text-lila-900">Higiene y Cuidado</h4>
+                                <p class="text-xs text-pastel-muted mt-0.5">Herramientas limpias y productos confiables en cada cita.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Horarios, Ubicación y Formulario de Cita -->
+    <section id="horarios" class="py-16 lg:py-24 bg-gradient-to-b from-lila-50/70 to-pastel-rose/50 border-t border-lila-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+
+                <!-- Columna izquierda: Horarios y Ubicación -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="space-y-2">
+                        <span class="inline-block text-xs uppercase tracking-[0.22em] font-bold text-lila-600 bg-white border border-lila-200 px-4 py-1.5 rounded-full">
+                            Visítanos
+                        </span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-lila-900">
+                            Horarios, Ubicación y Teléfonos
+                        </h2>
+                    </div>
+
+                    <!-- Tarjeta Horarios -->
+                    <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-card border border-lila-100 space-y-4">
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-2xl bg-lila-100 text-lila-700 flex items-center justify-center">
+                                <i class="fa-regular fa-clock text-lg"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-serif text-2xl font-bold text-lila-900">Horario de Atención</h3>
+                                <p class="text-xs text-pastel-muted">Te atendemos con gusto previa cita o llegada directa</p>
+                            </div>
+                        </div>
+
+                        <div class="divide-y divide-lila-100 text-sm">
+                            <div class="py-3 flex justify-between items-center">
+                                <span class="font-medium text-pastel-plum">Lunes, Miércoles, Jueves y Viernes</span>
+                                <span class="font-bold text-lila-700 bg-lila-50 px-3 py-1 rounded-full text-xs sm:text-sm">10:00 a.m. – 6:00 p.m.</span>
+                            </div>
+                            <div class="py-3 flex justify-between items-center">
+                                <span class="font-medium text-pastel-plum">Martes y Sábados</span>
+                                <span class="font-bold text-pink-700 bg-pastel-rose px-3 py-1 rounded-full text-xs sm:text-sm">10:00 a.m. – 4:00 p.m.</span>
+                            </div>
+                            <div class="py-3 flex justify-between items-center">
+                                <span class="font-medium text-pastel-muted">Domingos</span>
+                                <span class="text-xs font-semibold text-pastel-muted">Cerrado</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta Dirección y Teléfonos -->
+                    <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-card border border-lila-100 space-y-5">
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-11 h-11 rounded-2xl bg-pastel-rose text-pink-700 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-location-dot text-lg"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-serif text-2xl font-bold text-lila-900">Dirección</h3>
+                                <p class="text-sm text-pastel-muted mt-1 leading-relaxed">
+                                    <strong>Calle Bernal Díaz del Castillo</strong>, entre calles Coahuila y Chihuahua.<br>
+                                    Col. Progreso.
+                                </p>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Calle+Bernal+Diaz+del+Castillo+entre+Coahuila+y+Chihuahua+Colonia+Progreso+Acapulco" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-lila-700 hover:text-lila-500 mt-2.5 transition">
+                                    <i class="fa-solid fa-map-location-dot"></i> Abrir en Google Maps
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="border-t border-lila-100 pt-5 flex flex-col sm:flex-row gap-3">
+                            <a href="tel:7445053233" class="flex-1 flex items-center gap-3 p-3.5 rounded-2xl bg-lila-50 hover:bg-lila-100 border border-lila-200/70 transition">
+                                <div class="w-9 h-9 rounded-xl bg-lila-600 text-white flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-phone text-sm"></i>
+                                </div>
+                                <div>
+                                    <span class="text-[11px] text-pastel-muted block">Teléfono 1</span>
+                                    <span class="font-bold text-lila-900 text-sm">744 505 3233</span>
+                                </div>
+                            </a>
+                            <a href="tel:7443551147" class="flex-1 flex items-center gap-3 p-3.5 rounded-2xl bg-lila-50 hover:bg-lila-100 border border-lila-200/70 transition">
+                                <div class="w-9 h-9 rounded-xl bg-lila-600 text-white flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-phone text-sm"></i>
+                                </div>
+                                <div>
+                                    <span class="text-[11px] text-pastel-muted block">Teléfono 2</span>
+                                    <span class="font-bold text-lila-900 text-sm">744 355 1147</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna derecha: Agendar Cita por WhatsApp -->
+                <div id="agendar" class="lg:col-span-6">
+                    <div class="bg-white rounded-[2rem] p-6 sm:p-8 shadow-soft border border-lila-200/80">
+                        <div class="mb-6">
+                            <span class="inline-flex items-center gap-1.5 text-xs font-bold text-lila-700 bg-lila-100 px-3 py-1 rounded-full mb-3">
+                                <i class="fa-brands fa-whatsapp text-sm"></i> Respuesta rápida
+                            </span>
+                            <h3 class="font-serif text-3xl font-bold text-lila-900">Agenda tu cita</h3>
+                            <p class="text-sm text-pastel-muted mt-1">
+                                Completa tus datos y envíanos tu solicitud directo por WhatsApp para confirmar disponibilidad.
+                            </p>
+                        </div>
+
+                        <form id="booking-form" class="space-y-4">
+                            <div>
+                                <label for="client-name" class="block text-xs font-bold text-lila-900 uppercase tracking-wider mb-1.5">Tu Nombre</label>
+                                <input type="text" id="client-name" required placeholder="Ej. Ana Laura" class="w-full px-4 py-3 rounded-2xl bg-lila-50/60 border border-lila-200 text-sm text-pastel-plum placeholder:text-pastel-muted/60 focus:outline-none focus:ring-2 focus:ring-lila-400 focus:bg-white transition">
+                            </div>
+
+                            <div>
+                                <label for="client-service" class="block text-xs font-bold text-lila-900 uppercase tracking-wider mb-1.5">Servicio de Interés</label>
+                                <select id="client-service" class="w-full px-4 py-3 rounded-2xl bg-lila-50/60 border border-lila-200 text-sm text-pastel-plum focus:outline-none focus:ring-2 focus:ring-lila-400 focus:bg-white transition">
+                                    <option value="Aplicación de uñas acrílicas">Aplicación de uñas acrílicas</option>
+                                    <option value="Aplicación de gel semipermanente">Aplicación de gel semipermanente</option>
+                                    <option value="Pedicura y manicura">Pedicura y manicura</option>
+                                    <option value="Aplicación de extensiones de pestañas">Aplicación de extensiones de pestañas</option>
+                                    <option value="Ceja HD">Ceja HD</option>
+                                    <option value="Alaciados permanentes y exprés">Alaciados permanentes y exprés</option>
+                                    <option value="Corte de dama">Corte de dama</option>
+                                    <option value="Corte de caballero">Corte de caballero</option>
+                                </select>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="client-day" class="block text-xs font-bold text-lila-900 uppercase tracking-wider mb-1.5">Día preferido</label>
+                                    <input type="text" id="client-day" placeholder="Ej. Viernes por la tarde" class="w-full px-4 py-3 rounded-2xl bg-lila-50/60 border border-lila-200 text-sm text-pastel-plum placeholder:text-pastel-muted/60 focus:outline-none focus:ring-2 focus:ring-lila-400 focus:bg-white transition">
+                                </div>
+                                <div>
+                                    <label for="target-phone" class="block text-xs font-bold text-lila-900 uppercase tracking-wider mb-1.5">Enviar a WhatsApp</label>
+                                    <select id="target-phone" class="w-full px-4 py-3 rounded-2xl bg-lila-50/60 border border-lila-200 text-sm text-pastel-plum focus:outline-none focus:ring-2 focus:ring-lila-400 focus:bg-white transition">
+                                        <option value="527445053233">744 505 3233</option>
+                                        <option value="527443551147">744 355 1147</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="client-notes" class="block text-xs font-bold text-lila-900 uppercase tracking-wider mb-1.5">Comentarios adicionales (opcional)</label>
+                                <textarea id="client-notes" rows="2" placeholder="Ej. Me gustaría diseño en tonos lila pastel..." class="w-full px-4 py-3 rounded-2xl bg-lila-50/60 border border-lila-200 text-sm text-pastel-plum placeholder:text-pastel-muted/60 focus:outline-none focus:ring-2 focus:ring-lila-400 focus:bg-white transition"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full lila-gradient-btn text-white font-semibold py-4 rounded-2xl shadow-soft transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2.5 text-sm sm:text-base">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                Enviar Solicitud por WhatsApp
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-lila-900 text-lila-100 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6 border-b border-lila-800 pb-8">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-lila-700 text-lila-200 flex items-center justify-center">
+                        <i class="fa-solid fa-spa"></i>
+                    </div>
+                    <div>
+                        <p class="font-serif text-2xl font-bold text-white leading-none">Estética DALIZ</p>
+                        <p class="text-xs text-lila-300 mt-1">Col. Progreso • Calle Bernal Díaz del Castillo entre Coahuila y Chihuahua</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-4 text-sm">
+                    <a href="tel:7445053233" class="hover:text-white transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-phone text-lila-300"></i> 744 505 3233
+                    </a>
+                    <span class="text-lila-700">|</span>
+                    <a href="tel:7443551147" class="hover:text-white transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-phone text-lila-300"></i> 744 355 1147
+                    </a>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-lila-300">
+                <p>&copy; <span id="current-year"></span> Estética DALIZ. Todos los derechos reservados.</p>
+                <p>Lun, Mié, Jue y Vie: 10:00–18:00 • Mar y Sáb: 10:00–16:00</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/527445053233?text=Hola%20Est%C3%A9tica%20DALIZ%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20para%20agendar%20una%20cita." target="_blank" rel="noopener noreferrer" aria-label="Chatear por WhatsApp" class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-xl flex items-center justify-center transition transform hover:scale-110">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- Modal Lightbox para Galería -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 hidden bg-lila-900/80 backdrop-blur-sm items-center justify-center p-4">
+        <div class="relative max-w-2xl w-full bg-white rounded-3xl overflow-hidden shadow-2xl border border-lila-200">
+            <button id="lightbox-close" aria-label="Cerrar imagen" class="absolute top-3 right-3 z-10 w-10 h-10 rounded-full bg-white/90 hover:bg-lila-100 text-lila-900 flex items-center justify-center shadow-md transition">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <div class="bg-lila-50 max-h-[70vh] flex items-center justify-center overflow-hidden">
+                <img id="lightbox-img" src="" alt="" class="max-h-[70vh] w-auto object-contain">
+            </div>
+            <div class="p-5 bg-white">
+                <h4 id="lightbox-title" class="font-serif text-2xl font-bold text-lila-900"></h4>
+                <p id="lightbox-desc" class="text-sm text-pastel-muted mt-1"></p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Año actual en footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Menú móvil
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Filtros de galería
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const galleryCards = document.querySelectorAll('.gallery-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-lila-600', 'text-white', 'shadow-sm');
+                    b.classList.add('bg-white', 'text-pastel-muted', 'border', 'border-lila-200');
+                });
+                btn.classList.remove('bg-white', 'text-pastel-muted', 'border', 'border-lila-200');
+                btn.classList.add('bg-lila-600', 'text-white', 'shadow-sm');
+
+                const filter = btn.dataset.filter;
+                galleryCards.forEach(card => {
+                    if (filter === 'all' || card.dataset.category === filter) {
+                        card.classList.remove('hidden');
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                });
+            });
+        });
+
+        // Lightbox para galería e imagen del salón
+        const modal = document.getElementById('lightbox-modal');
+        const modalImg = document.getElementById('lightbox-img');
+        const modalTitle = document.getElementById('lightbox-title');
+        const modalDesc = document.getElementById('lightbox-desc');
+        const modalClose = document.getElementById('lightbox-close');
+
+        function openLightbox(el) {
+            modalImg.src = el.dataset.src;
+            modalImg.alt = el.dataset.title;
+            modalTitle.textContent = el.dataset.title;
+            modalDesc.textContent = el.dataset.desc;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        document.querySelectorAll('.gallery-card, .gallery-trigger').forEach(item => {
+            item.addEventListener('click', () => openLightbox(item));
+        });
+
+        function closeLightbox() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        modalClose.addEventListener('click', closeLightbox);
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeLightbox();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeLightbox();
+        });
+
+        // Pre-seleccionar servicio desde tarjetas
+        document.querySelectorAll('.service-select-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const service = btn.dataset.service;
+                const select = document.getElementById('client-service');
+                if (select) {
+                    select.value = service;
+                }
+            });
+        });
+
+        // Enviar cita a WhatsApp
+        document.getElementById('booking-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('client-name').value.trim();
+            const service = document.getElementById('client-service').value;
+            const day = document.getElementById('client-day').value.trim();
+            const phone = document.getElementById('target-phone').value;
+            const notes = document.getElementById('client-notes').value.trim();
+
+            let msg = `¡Hola Estética DALIZ! Soy ${name} y me gustaría agendar una cita para: *${service}*.`;
+            if (day) msg += `\nDía/horario preferido: ${day}.`;
+            if (notes) msg += `\nDetalles: ${notes}`;
+
+            const url = `https://wa.me/${phone}?text=${encodeURIComponent(msg)}`;
+            window.open(url, '_blank', 'noopener,noreferrer');
+        });
+    </script>
+</body>
+</html>
